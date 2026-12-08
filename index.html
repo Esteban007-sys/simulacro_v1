@@ -108,90 +108,90 @@
       </div>
     </section>
 
-    <section id="galeria">
-      <div>
-        <div>
-          <p>Recorrido Visual</p>
-          <h2>Nuestros Recursos en Acción</h2>
-          <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel.</p>
+    <section id="galeria" class="bg-[#131c2e] border-t border-white/5 py-16 md:py-24">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center max-w-xl mx-auto mb-12">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-400">Recorrido Visual</p>
+          <h2 class="mt-2 text-2xl md:text-3xl font-bold leading-tight text-white">Nuestros Recursos en Acción</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Desliza entre los cuatro ejes operativos utilizando los controles del carrusel.</p>
         </div>
 
-        <div>
-          <input type="radio" name="galeria" id="g1" checked />
-          <input type="radio" name="galeria" id="g2" />
-          <input type="radio" name="galeria" id="g3" />
-          <input type="radio" name="galeria" id="g4" />
+        <div class="max-w-3xl mx-auto">
+          <input type="radio" name="galeria" id="g1" checked class="sr-only peer/g1" />
+          <input type="radio" name="galeria" id="g2" class="sr-only peer/g2" />
+          <input type="radio" name="galeria" id="g3" class="sr-only peer/g3" />
+          <input type="radio" name="galeria" id="g4" class="sr-only peer/g4" />
 
-          <div>
-            <div>
-              <article>
-                <div>
-                  <img src="./src/courthouse.png" alt="01. Sede Judicial" />
+          <div class="relative overflow-hidden rounded-2xl bg-[#1d283d] border border-white/10 shadow-xl shadow-black/30 peer-checked/g1:[&_.track]:translate-x-0 peer-checked/g2:[&_.track]:-translate-x-full peer-checked/g3:[&_.track]:-translate-x-[200%] peer-checked/g4:[&_.track]:-translate-x-[300%] peer-checked/g1:[&_.ctrl-1]:flex peer-checked/g2:[&_.ctrl-2]:flex peer-checked/g3:[&_.ctrl-3]:flex peer-checked/g4:[&_.ctrl-4]:flex">
+            <div class="track flex transition-transform duration-500 ease-out">
+              <article class="w-full shrink-0 px-12 py-10 sm:px-16 flex flex-col items-center text-center md:flex-row md:text-left md:justify-center gap-6">
+                <div class="shrink-0 size-24 rounded-2xl bg-[#0f172a] border border-white/5 flex items-center justify-center p-4">
+                  <img src="./src/courthouse.png" alt="01. Sede Judicial" class="size-full object-contain" />
                 </div>
-                <div>
-                  <h3>01. Sede Judicial</h3>
-                  <p>Estrategia procesal sólida ante juzgados y tribunales colegiados.</p>
-                  <p>Fuente: Hilmy Abiyyu A. (Flaticon)</p>
+                <div class="max-w-md">
+                  <h3 class="text-base sm:text-lg font-bold text-amber-400">01. Sede Judicial</h3>
+                  <p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-200">Estrategia procesal sólida ante juzgados y tribunales colegiados.</p>
+                  <p class="mt-3 text-[11px] text-slate-400">Fuente: Hilmy Abiyyu A. (Flaticon)</p>
                 </div>
               </article>
 
-              <article>
-                <div>
-                  <img src="./src/detective.png" alt="02. Investigación de Campo" />
+              <article class="w-full shrink-0 px-12 py-10 sm:px-16 flex flex-col items-center text-center md:flex-row md:text-left md:justify-center gap-6">
+                <div class="shrink-0 size-24 rounded-2xl bg-[#0f172a] border border-white/5 flex items-center justify-center p-4">
+                  <img src="./src/detective.png" alt="02. Investigación de Campo" class="size-full object-contain" />
                 </div>
-                <div>
-                  <h3>02. Investigación de Campo</h3>
-                  <p>Verificación de testimonios, peritajes técnicos y análisis forense.</p>
-                  <p>Fuente: Hilmy Abiyyu A. (Flaticon)</p>
-                </div>
-              </article>
-
-              <article>
-                <div>
-                  <img src="./src/policeman.png" alt="03. Control de Procedimientos" />
-                </div>
-                <div>
-                  <h3>03. Control de Procedimientos</h3>
-                  <p>Evaluación estricta de la legalidad en actuaciones e informes policiales.</p>
-                  <p>Fuente: Hilmy Abiyyu A. (Flaticon)</p>
+                <div class="max-w-md">
+                  <h3 class="text-base sm:text-lg font-bold text-amber-400">02. Investigación de Campo</h3>
+                  <p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-200">Verificación de testimonios, peritajes técnicos y análisis forense.</p>
+                  <p class="mt-3 text-[11px] text-slate-400">Fuente: Hilmy Abiyyu A. (Flaticon)</p>
                 </div>
               </article>
 
-              <article>
-                <div>
-                  <img src="./src/handcuffs.png" alt="04. Garantías y Debido Proceso" />
+              <article class="w-full shrink-0 px-12 py-10 sm:px-16 flex flex-col items-center text-center md:flex-row md:text-left md:justify-center gap-6">
+                <div class="shrink-0 size-24 rounded-2xl bg-[#0f172a] border border-white/5 flex items-center justify-center p-4">
+                  <img src="./src/policeman.png" alt="03. Control de Procedimientos" class="size-full object-contain" />
                 </div>
-                <div>
-                  <h3>04. Garantías y Debido Proceso</h3>
-                  <p>Protección efectiva de derechos fundamentales desde el primer minuto.</p>
-                  <p>Fuente: Hilmy Abiyyu A. (Flaticon)</p>
+                <div class="max-w-md">
+                  <h3 class="text-base sm:text-lg font-bold text-amber-400">03. Control de Procedimientos</h3>
+                  <p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-200">Evaluación estricta de la legalidad en actuaciones e informes policiales.</p>
+                  <p class="mt-3 text-[11px] text-slate-400">Fuente: Hilmy Abiyyu A. (Flaticon)</p>
+                </div>
+              </article>
+
+              <article class="w-full shrink-0 px-12 py-10 sm:px-16 flex flex-col items-center text-center md:flex-row md:text-left md:justify-center gap-6">
+                <div class="shrink-0 size-24 rounded-2xl bg-[#0f172a] border border-white/5 flex items-center justify-center p-4">
+                  <img src="./src/handcuffs.png" alt="04. Garantías y Debido Proceso" class="size-full object-contain" />
+                </div>
+                <div class="max-w-md">
+                  <h3 class="text-base sm:text-lg font-bold text-amber-400">04. Garantías y Debido Proceso</h3>
+                  <p class="mt-2 text-xs sm:text-sm leading-relaxed text-slate-200">Protección efectiva de derechos fundamentales desde el primer minuto.</p>
+                  <p class="mt-3 text-[11px] text-slate-400">Fuente: Hilmy Abiyyu A. (Flaticon)</p>
                 </div>
               </article>
             </div>
 
-            <div>
-              <label for="g4" aria-label="Diapositiva anterior">&lsaquo;</label>
-              <label for="g2" aria-label="Diapositiva siguiente">&rsaquo;</label>
+            <div class="ctrl-1 hidden pointer-events-none absolute inset-y-0 inset-x-3 sm:inset-x-4 items-center justify-between">
+              <label for="g4" aria-label="Diapositiva anterior" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&lsaquo;</label>
+              <label for="g2" aria-label="Diapositiva siguiente" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&rsaquo;</label>
             </div>
-            <div>
-              <label for="g1" aria-label="Diapositiva anterior">&lsaquo;</label>
-              <label for="g3" aria-label="Diapositiva siguiente">&rsaquo;</label>
+            <div class="ctrl-2 hidden pointer-events-none absolute inset-y-0 inset-x-3 sm:inset-x-4 items-center justify-between">
+              <label for="g1" aria-label="Diapositiva anterior" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&lsaquo;</label>
+              <label for="g3" aria-label="Diapositiva siguiente" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&rsaquo;</label>
             </div>
-            <div>
-              <label for="g2" aria-label="Diapositiva anterior">&lsaquo;</label>
-              <label for="g4" aria-label="Diapositiva siguiente">&rsaquo;</label>
+            <div class="ctrl-3 hidden pointer-events-none absolute inset-y-0 inset-x-3 sm:inset-x-4 items-center justify-between">
+              <label for="g2" aria-label="Diapositiva anterior" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&lsaquo;</label>
+              <label for="g4" aria-label="Diapositiva siguiente" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&rsaquo;</label>
             </div>
-            <div>
-              <label for="g3" aria-label="Diapositiva anterior">&lsaquo;</label>
-              <label for="g1" aria-label="Diapositiva siguiente">&rsaquo;</label>
+            <div class="ctrl-4 hidden pointer-events-none absolute inset-y-0 inset-x-3 sm:inset-x-4 items-center justify-between">
+              <label for="g3" aria-label="Diapositiva anterior" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&lsaquo;</label>
+              <label for="g1" aria-label="Diapositiva siguiente" class="pointer-events-auto size-8 sm:size-9 rounded-full bg-[#0f172a]/90 hover:bg-amber-500 text-white hover:text-slate-950 border border-white/10 flex items-center justify-center cursor-pointer transition select-none text-lg leading-none">&rsaquo;</label>
             </div>
           </div>
 
-          <div>
-            <label for="g1" aria-label="Ir a diapositiva 1"></label>
-            <label for="g2" aria-label="Ir a diapositiva 2"></label>
-            <label for="g3" aria-label="Ir a diapositiva 3"></label>
-            <label for="g4" aria-label="Ir a diapositiva 4"></label>
+          <div class="flex justify-center items-center gap-2.5 mt-5 peer-checked/g1:[&_.dot-1]:bg-amber-400 peer-checked/g1:[&_.dot-1]:scale-110 peer-checked/g2:[&_.dot-2]:bg-amber-400 peer-checked/g2:[&_.dot-2]:scale-110 peer-checked/g3:[&_.dot-3]:bg-amber-400 peer-checked/g3:[&_.dot-3]:scale-110 peer-checked/g4:[&_.dot-4]:bg-amber-400 peer-checked/g4:[&_.dot-4]:scale-110">
+            <label for="g1" aria-label="Ir a diapositiva 1" class="dot-1 size-2.5 rounded-full bg-slate-500/70 hover:bg-amber-300 cursor-pointer transition"></label>
+            <label for="g2" aria-label="Ir a diapositiva 2" class="dot-2 size-2.5 rounded-full bg-slate-500/70 hover:bg-amber-300 cursor-pointer transition"></label>
+            <label for="g3" aria-label="Ir a diapositiva 3" class="dot-3 size-2.5 rounded-full bg-slate-500/70 hover:bg-amber-300 cursor-pointer transition"></label>
+            <label for="g4" aria-label="Ir a diapositiva 4" class="dot-4 size-2.5 rounded-full bg-slate-500/70 hover:bg-amber-300 cursor-pointer transition"></label>
           </div>
         </div>
       </div>
